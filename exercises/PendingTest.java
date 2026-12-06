@@ -2,7 +2,7 @@ import java.io.StringReader;
 import java.io.StringWriter;
 import java.util.List;
 
-/** Two extension scenarios. Compile only after implementing WORKBOOK.md. */
+/** Reference scenarios for the pending extension taught in the final lesson. */
 public final class PendingTest {
     public static void main(String[] args) throws Exception {
         modelSnapshot();
